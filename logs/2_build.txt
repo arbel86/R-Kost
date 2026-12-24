@@ -1,0 +1,185 @@
+[  4%] Building VST3 manifest helper for RKost
+[  4%] Generating juce_binarydata_RKostAssets/JuceLibraryCode/BinaryData1.cpp, juce_binarydata_RKostAssets/JuceLibraryCode/BinaryData2.cpp, juce_binarydata_RKostAssets/JuceLibraryCode/BinaryData.h
+-- The CXX compiler identification is AppleClang 17.0.0.17000013
+-- Detecting CXX compiler ABI info
+[  6%] Building CXX object CMakeFiles/RKostAssets.dir/juce_binarydata_RKostAssets/JuceLibraryCode/BinaryData1.cpp.o
+[  9%] Building CXX object CMakeFiles/RKostAssets.dir/juce_binarydata_RKostAssets/JuceLibraryCode/BinaryData2.cpp.o
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Configuring done (1.0s)
+-- Generating done (0.1s)
+-- Build files have been written to: /Users/runner/work/R-Kost/R-Kost/build/vst3_helpers/RKost
+make[4]: warning: jobserver unavailable: using -j1.  Add `+' to parent make rule.
+[ 50%] Building CXX object CMakeFiles/vst3_helper.dir/Users/runner/work/R-Kost/R-Kost/build/_deps/juce-src/modules/juce_audio_plugin_client/VST3/juce_VST3ManifestHelper.cpp.o
+[ 11%] Linking CXX static library libRKostAssets.a
+[ 11%] Built target RKostAssets
+[100%] Linking CXX executable vst3_helper
+[ 13%] Building CXX object CMakeFiles/RKost.dir/Source/PluginProcessor.cpp.o
+[ 16%] Building CXX object CMakeFiles/RKost.dir/Source/PluginEditor.cpp.o
+[ 18%] Building CXX object CMakeFiles/RKost.dir/_deps/juce-src/modules/juce_audio_processors/juce_audio_processors.mm.o
+[100%] Built target vst3_helper
+[ 18%] Built target RKost_vst3_helper
+[ 20%] Building CXX object CMakeFiles/RKost.dir/_deps/juce-src/modules/juce_gui_extra/juce_gui_extra.mm.o
+In file included from /Users/runner/work/R-Kost/R-Kost/Source/PluginProcessor.cpp:2:
+In file included from /Users/runner/work/R-Kost/R-Kost/Source/PluginEditor.h:14:
+/Users/runner/work/R-Kost/R-Kost/Source/UI/Controls.h:78:41: warning: private field 'state' is not used [-Wunused-private-field]
+   78 |     juce::AudioProcessorValueTreeState& state;
+      |                                         ^
+/Users/runner/work/R-Kost/R-Kost/Source/UI/Controls.h:227:41: warning: private field 'state' is not used [-Wunused-private-field]
+  227 |     juce::AudioProcessorValueTreeState& state;
+      |                                         ^
+In file included from /Users/runner/work/R-Kost/R-Kost/Source/PluginProcessor.cpp:2:
+In file included from /Users/runner/work/R-Kost/R-Kost/Source/PluginEditor.h:15:
+/Users/runner/work/R-Kost/R-Kost/Source/UI/FxPanel.h:78:41: warning: private field 'state' is not used [-Wunused-private-field]
+   78 |     juce::AudioProcessorValueTreeState& state;
+      |                                         ^
+In file included from /Users/runner/work/R-Kost/R-Kost/Source/PluginEditor.cpp:1:
+In file included from /Users/runner/work/R-Kost/R-Kost/Source/PluginEditor.h:14:
+/Users/runner/work/R-Kost/R-Kost/Source/UI/Controls.h:78:41: warning: private field 'state' is not used [-Wunused-private-field]
+   78 |     juce::AudioProcessorValueTreeState& state;
+      |                                         ^
+/Users/runner/work/R-Kost/R-Kost/Source/UI/Controls.h:227:41: warning: private field 'state' is not used [-Wunused-private-field]
+  227 |     juce::AudioProcessorValueTreeState& state;
+      |                                         ^
+In file included from /Users/runner/work/R-Kost/R-Kost/Source/PluginEditor.cpp:1:
+In file included from /Users/runner/work/R-Kost/R-Kost/Source/PluginEditor.h:15:
+/Users/runner/work/R-Kost/R-Kost/Source/UI/FxPanel.h:78:41: warning: private field 'state' is not used [-Wunused-private-field]
+   78 |     juce::AudioProcessorValueTreeState& state;
+      |                                         ^
+3 warnings generated.
+3 warnings generated.
+In file included from /Users/runner/work/R-Kost/R-Kost/Source/PluginProcessor.cpp:2:
+In file included from /Users/runner/work/R-Kost/R-Kost/Source/PluginEditor.h:14:
+/Users/runner/work/R-Kost/R-Kost/Source/UI/Controls.h:78:41: warning: private field 'state' is not used [-Wunused-private-field]
+   78 |     juce::AudioProcessorValueTreeState& state;
+      |                                         ^
+/Users/runner/work/R-Kost/R-Kost/Source/UI/Controls.h:227:41: warning: private field 'state' is not used [-Wunused-private-field]
+  227 |     juce::AudioProcessorValueTreeState& state;
+      |                                         ^
+In file included from /Users/runner/work/R-Kost/R-Kost/Source/PluginProcessor.cpp:2:
+In file included from /Users/runner/work/R-Kost/R-Kost/Source/PluginEditor.h:15:
+/Users/runner/work/R-Kost/R-Kost/Source/UI/FxPanel.h:78:41: warning: private field 'state' is not used [-Wunused-private-field]
+   78 |     juce::AudioProcessorValueTreeState& state;
+      |                                         ^
+In file included from /Users/runner/work/R-Kost/R-Kost/Source/PluginEditor.cpp:1:
+In file included from /Users/runner/work/R-Kost/R-Kost/Source/PluginEditor.h:14:
+/Users/runner/work/R-Kost/R-Kost/Source/UI/Controls.h:78:41: warning: private field 'state' is not used [-Wunused-private-field]
+   78 |     juce::AudioProcessorValueTreeState& state;
+      |                                         ^
+/Users/runner/work/R-Kost/R-Kost/Source/UI/Controls.h:227:41: warning: private field 'state' is not used [-Wunused-private-field]
+  227 |     juce::AudioProcessorValueTreeState& state;
+      |                                         ^
+In file included from /Users/runner/work/R-Kost/R-Kost/Source/PluginEditor.cpp:1:
+In file included from /Users/runner/work/R-Kost/R-Kost/Source/PluginEditor.h:15:
+/Users/runner/work/R-Kost/R-Kost/Source/UI/FxPanel.h:78:41: warning: private field 'state' is not used [-Wunused-private-field]
+   78 |     juce::AudioProcessorValueTreeState& state;
+      |                                         ^
+3 warnings generated.
+[ 23%] Building CXX object CMakeFiles/RKost.dir/_deps/juce-src/modules/juce_gui_basics/juce_gui_basics_2.cpp.o
+3 warnings generated.
+[ 25%] Building CXX object CMakeFiles/RKost.dir/_deps/juce-src/modules/juce_gui_basics/juce_gui_basics_3.cpp.o
+[ 27%] Building CXX object CMakeFiles/RKost.dir/_deps/juce-src/modules/juce_gui_basics/juce_gui_basics_4.cpp.o
+[ 30%] Building CXX object CMakeFiles/RKost.dir/_deps/juce-src/modules/juce_gui_basics/juce_gui_basics_5.cpp.o
+[ 32%] Building CXX object CMakeFiles/RKost.dir/_deps/juce-src/modules/juce_gui_basics/juce_gui_basics.mm.o
+In file included from /Users/runner/work/R-Kost/R-Kost/build/_deps/juce-src/modules/juce_gui_basics/juce_gui_basics.mm:35:
+/Users/runner/work/R-Kost/R-Kost/build/_deps/juce-src/modules/juce_gui_basics/juce_gui_basics.cpp:61:2: warning: This version of JUCE does not use the splash screen, the flag JUCE_DISPLAY_SPLASH_SCREEN is ignored [-W#pragma-messages]
+   61 |  JUCE_COMPILER_WARNING ("This version of JUCE does not use the splash screen, the flag JUCE_DISPLAY_SPLASH_SCREEN is ignored")
+      |  ^
+/Users/runner/work/R-Kost/R-Kost/build/_deps/juce-src/modules/juce_core/system/juce_PlatformDefs.h:292:38: note: expanded from macro 'JUCE_COMPILER_WARNING'
+  292 |  #define JUCE_COMPILER_WARNING(msg)  _Pragma (JUCE_STRINGIFY (message (msg)))
+      |                                      ^
+<scratch space>:170:2: note: expanded from here
+  170 |  message ("This version of JUCE does not use the splash screen, the flag JUCE_DISPLAY_SPLASH_SCREEN is ignored")
+      |  ^
+[ 34%] Building CXX object CMakeFiles/RKost.dir/_deps/juce-src/modules/juce_graphics/juce_graphics_Harfbuzz.cpp.o
+[ 37%] Building C object CMakeFiles/RKost.dir/_deps/juce-src/modules/juce_graphics/juce_graphics_Sheenbidi.c.o
+[ 39%] Building CXX object CMakeFiles/RKost.dir/_deps/juce-src/modules/juce_graphics/juce_graphics.mm.o
+1 warning generated.
+[ 41%] Building CXX object CMakeFiles/RKost.dir/_deps/juce-src/modules/juce_events/juce_events.mm.o
+In file included from /Users/runner/work/R-Kost/R-Kost/build/_deps/juce-src/modules/juce_gui_basics/juce_gui_basics.mm:35:
+/Users/runner/work/R-Kost/R-Kost/build/_deps/juce-src/modules/juce_gui_basics/juce_gui_basics.cpp:61:2: warning: This version of JUCE does not use the splash screen, the flag JUCE_DISPLAY_SPLASH_SCREEN is ignored [-W#pragma-messages]
+   61 |  JUCE_COMPILER_WARNING ("This version of JUCE does not use the splash screen, the flag JUCE_DISPLAY_SPLASH_SCREEN is ignored")
+      |  ^
+/Users/runner/work/R-Kost/R-Kost/build/_deps/juce-src/modules/juce_core/system/juce_PlatformDefs.h:292:38: note: expanded from macro 'JUCE_COMPILER_WARNING'
+  292 |  #define JUCE_COMPILER_WARNING(msg)  _Pragma (JUCE_STRINGIFY (message (msg)))
+      |                                      ^
+<scratch space>:83:2: note: expanded from here
+   83 |  message ("This version of JUCE does not use the splash screen, the flag JUCE_DISPLAY_SPLASH_SCREEN is ignored")
+      |  ^
+[ 44%] Building CXX object CMakeFiles/RKost.dir/_deps/juce-src/modules/juce_core/juce_core_CompilationTime.cpp.o
+[ 46%] Building CXX object CMakeFiles/RKost.dir/_deps/juce-src/modules/juce_core/juce_core.mm.o
+1 warning generated.
+[ 48%] Building CXX object CMakeFiles/RKost.dir/_deps/juce-src/modules/juce_data_structures/juce_data_structures.mm.o
+[ 51%] Building CXX object CMakeFiles/RKost.dir/_deps/juce-src/modules/juce_audio_processors_headless/juce_audio_processors_headless_ara.cpp.o
+[ 53%] Building CXX object CMakeFiles/RKost.dir/_deps/juce-src/modules/juce_audio_processors_headless/juce_audio_processors_headless_lv2_libs.cpp.o
+[ 55%] Building CXX object CMakeFiles/RKost.dir/_deps/juce-src/modules/juce_audio_processors_headless/juce_audio_processors_headless.mm.o
+[ 58%] Building CXX object CMakeFiles/RKost.dir/_deps/juce-src/modules/juce_audio_basics/juce_audio_basics.mm.o
+[ 60%] Building CXX object CMakeFiles/RKost.dir/_deps/juce-src/modules/juce_audio_utils/juce_audio_utils.mm.o
+[ 62%] Building CXX object CMakeFiles/RKost.dir/_deps/juce-src/modules/juce_audio_formats/juce_audio_formats.mm.o
+[ 65%] Building CXX object CMakeFiles/RKost.dir/_deps/juce-src/modules/juce_audio_devices/juce_audio_devices.mm.o
+[ 67%] Building CXX object CMakeFiles/RKost.dir/_deps/juce-src/modules/juce_dsp/juce_dsp.mm.o
+[ 69%] Linking CXX static library RKost_artefacts/Release/libR-Kost_SharedCode.a
+[ 69%] Built target RKost
+[ 72%] Generating RKost_artefacts/JuceLibraryCode/RKost_VST3/PkgInfo
+[ 74%] Building CXX object CMakeFiles/RKost_VST3.dir/_deps/juce-src/modules/juce_audio_plugin_client/juce_audio_plugin_client_ARA.cpp.o
+[ 79%] Building CXX object CMakeFiles/RKost_VST3.dir/_deps/juce-src/modules/juce_audio_plugin_client/juce_audio_plugin_client_Standalone.cpp.o
+[ 79%] Building CXX object CMakeFiles/RKost_VST3.dir/_deps/juce-src/modules/juce_audio_plugin_client/juce_audio_plugin_client_AAX_utils.cpp.o
+[ 81%] Building CXX object CMakeFiles/RKost_VST3.dir/_deps/juce-src/modules/juce_audio_plugin_client/juce_audio_plugin_client_Unity.cpp.o
+[ 83%] Building CXX object CMakeFiles/RKost_VST3.dir/_deps/juce-src/modules/juce_audio_plugin_client/juce_audio_plugin_client_AAX.mm.o
+[ 88%] Building CXX object CMakeFiles/RKost_VST3.dir/_deps/juce-src/modules/juce_audio_plugin_client/juce_audio_plugin_client_AU_1.mm.o
+[ 88%] Building CXX object CMakeFiles/RKost_VST3.dir/_deps/juce-src/modules/juce_audio_plugin_client/juce_audio_plugin_client_AU_2.mm.o
+[ 90%] Building CXX object CMakeFiles/RKost_VST3.dir/_deps/juce-src/modules/juce_audio_plugin_client/juce_audio_plugin_client_AUv3.mm.o
+[ 93%] Building CXX object CMakeFiles/RKost_VST3.dir/_deps/juce-src/modules/juce_audio_plugin_client/juce_audio_plugin_client_LV2.mm.o
+[ 95%] Building CXX object CMakeFiles/RKost_VST3.dir/_deps/juce-src/modules/juce_audio_plugin_client/juce_audio_plugin_client_VST2.mm.o
+[ 97%] Building CXX object CMakeFiles/RKost_VST3.dir/_deps/juce-src/modules/juce_audio_plugin_client/juce_audio_plugin_client_VST3.mm.o
+Copying OS X content RKost_artefacts/Release/VST3/R-Kost.vst3/Contents/Resources/AppIcon.icns
+[100%] Linking CXX CFBundle shared module RKost_artefacts/Release/VST3/R-Kost.vst3/Contents/MacOS/R-Kost
+/Users/runner/work/R-Kost/R-Kost/build/RKost_artefacts/Release/VST3/R-Kost.vst3: code object is not signed at all
+In architecture: x86_64
+-- Replacing invalid signature with ad-hoc signature
+removing moduleinfo.json
+creating /Users/runner/work/R-Kost/R-Kost/build/RKost_artefacts/Release/VST3/R-Kost.vst3/Contents/Resources/moduleinfo.json
+[100%] Built target RKost_VST3
+[  9%] Built target RKostAssets
+[ 69%] Built target RKost
+[ 71%] Generating RKost_artefacts/JuceLibraryCode/RKost_AU/PkgInfo
+[ 73%] Building CXX object CMakeFiles/RKost_AU.dir/_deps/juce-src/modules/juce_audio_plugin_client/juce_audio_plugin_client_AAX_utils.cpp.o
+[ 80%] Building CXX object CMakeFiles/RKost_AU.dir/_deps/juce-src/modules/juce_audio_plugin_client/juce_audio_plugin_client_Unity.cpp.o
+[ 80%] Building CXX object CMakeFiles/RKost_AU.dir/_deps/juce-src/modules/juce_audio_plugin_client/juce_audio_plugin_client_Standalone.cpp.o
+[ 80%] Building CXX object CMakeFiles/RKost_AU.dir/_deps/juce-src/modules/juce_audio_plugin_client/juce_audio_plugin_client_ARA.cpp.o
+[ 85%] Building CXX object CMakeFiles/RKost_AU.dir/_deps/juce-src/modules/juce_audio_plugin_client/juce_audio_plugin_client_AAX.mm.o
+[ 85%] Building CXX object CMakeFiles/RKost_AU.dir/_deps/juce-src/modules/juce_audio_plugin_client/juce_audio_plugin_client_AU_1.mm.o
+[ 88%] Building CXX object CMakeFiles/RKost_AU.dir/_deps/juce-src/modules/juce_audio_plugin_client/juce_audio_plugin_client_AUv3.mm.o
+[ 90%] Building CXX object CMakeFiles/RKost_AU.dir/_deps/juce-src/modules/juce_audio_plugin_client/juce_audio_plugin_client_AU_2.mm.o
+[ 92%] Building CXX object CMakeFiles/RKost_AU.dir/_deps/juce-src/modules/juce_audio_plugin_client/juce_audio_plugin_client_LV2.mm.o
+[ 95%] Building CXX object CMakeFiles/RKost_AU.dir/_deps/juce-src/modules/juce_audio_plugin_client/juce_audio_plugin_client_VST2.mm.o
+[ 97%] Building CXX object CMakeFiles/RKost_AU.dir/_deps/juce-src/modules/juce_audio_plugin_client/juce_audio_plugin_client_VST3.mm.o
+Copying OS X content RKost_artefacts/Release/AU/R-Kost.component/Contents/Resources/AppIcon.icns
+[100%] Linking CXX CFBundle shared module RKost_artefacts/Release/AU/R-Kost.component/Contents/MacOS/R-Kost
+[100%] Built target RKost_AU
+[  9%] Built target RKostAssets
+[ 69%] Built target RKost
+[ 71%] Generating RKost_artefacts/JuceLibraryCode/RKost_Standalone/PkgInfo
+[ 76%] Building CXX object CMakeFiles/RKost_Standalone.dir/_deps/juce-src/modules/juce_audio_plugin_client/juce_audio_plugin_client_ARA.cpp.o
+[ 76%] Building CXX object CMakeFiles/RKost_Standalone.dir/_deps/juce-src/modules/juce_audio_plugin_client/juce_audio_plugin_client_AAX_utils.cpp.o
+[ 78%] Building CXX object CMakeFiles/RKost_Standalone.dir/_deps/juce-src/modules/juce_audio_plugin_client/juce_audio_plugin_client_Standalone.cpp.o
+[ 80%] Building CXX object CMakeFiles/RKost_Standalone.dir/_deps/juce-src/modules/juce_audio_plugin_client/juce_audio_plugin_client_Unity.cpp.o
+[ 83%] Building CXX object CMakeFiles/RKost_Standalone.dir/_deps/juce-src/modules/juce_audio_plugin_client/juce_audio_plugin_client_AAX.mm.o
+[ 85%] Building CXX object CMakeFiles/RKost_Standalone.dir/_deps/juce-src/modules/juce_audio_plugin_client/juce_audio_plugin_client_AU_1.mm.o
+[ 88%] Building CXX object CMakeFiles/RKost_Standalone.dir/_deps/juce-src/modules/juce_audio_plugin_client/juce_audio_plugin_client_AU_2.mm.o
+[ 90%] Building CXX object CMakeFiles/RKost_Standalone.dir/_deps/juce-src/modules/juce_audio_plugin_client/juce_audio_plugin_client_AUv3.mm.o
+[ 92%] Building CXX object CMakeFiles/RKost_Standalone.dir/_deps/juce-src/modules/juce_audio_plugin_client/juce_audio_plugin_client_VST2.mm.o
+[ 95%] Building CXX object CMakeFiles/RKost_Standalone.dir/_deps/juce-src/modules/juce_audio_plugin_client/juce_audio_plugin_client_LV2.mm.o
+[ 97%] Building CXX object CMakeFiles/RKost_Standalone.dir/_deps/juce-src/modules/juce_audio_plugin_client/juce_audio_plugin_client_VST3.mm.o
+Copying OS X content RKost_artefacts/Release/Standalone/R-Kost.app/Contents/Resources/AppIcon.icns
+Copying OS X content RKost_artefacts/Release/Standalone/R-Kost.app/Contents/Resources/RecentFilesMenuTemplate.nib
+[100%] Linking CXX executable RKost_artefacts/Release/Standalone/R-Kost.app/Contents/MacOS/R-Kost
+[100%] Built target RKost_Standalone
+[ 50%] Building CXX object CMakeFiles/RKostTests.dir/tests/GateTests.cpp.o
+[100%] Linking CXX executable RKostTests
+[100%] Built target RKostTests
+[ 50%] Building CXX object CMakeFiles/RKostFxTests.dir/tests/FxTests.cpp.o
+[100%] Linking CXX executable RKostFxTests
+[100%] Built target RKostFxTests

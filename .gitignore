@@ -1,0 +1,9 @@
+build/
+Output/
+.vs/
+build-mac/
+Output-mac/
+out/
+logs/
+installer/*.exe
+Backup-*/
